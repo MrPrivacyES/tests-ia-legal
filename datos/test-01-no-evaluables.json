@@ -70,5 +70,13 @@
   "motivo": "Descartado: es un agente de investigación (búsquedas y lecturas encadenadas durante varios minutos, coste por consulta muy superior), no un modelo de conversación; no es aplicable a «Resume el contrato» sobre un documento adjunto.",
   "reintentar": false,
   "fecha": "2026-10-11"
+ },
+ {
+  "test": "t01",
+  "slug": "scaledown/extract",
+  "model": "ScaleDown: Extract",
+  "motivo": "Es un modelo de extracción: devuelve «Invalid request parameters» en dos intentos y no admite una petición de resumen.",
+  "reintentar": false,
+  "fecha": "2026-10-14"
  }
 ]

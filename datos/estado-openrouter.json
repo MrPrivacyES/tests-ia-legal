@@ -1,6 +1,6 @@
 {
   "corte": "2026-07-27",
-  "ultimo_barrido": "2026-10-11",
+  "ultimo_barrido": "2026-10-14",
   "tokens_entrada_estimados": 6500,
   "tokens_salida_estimados": 4000,
   "probados": [
@@ -876,10 +876,62 @@
     },
     {
       "slug": "inclusionai/ling-3.1-flash",
-      "fecha": "2026-10-11",
-      "ejecuciones": 1,
+      "fecha": "2026-10-14",
+      "ejecuciones": 3,
       "costes": {
-        "1": 0
+        "1": 0,
+        "2": 0.0011,
+        "3": 0.00062
+      }
+    },
+    {
+      "slug": "meta/muse-wonder",
+      "fecha": "2026-10-14",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.05,
+        "2": 0.031,
+        "3": 0.027
+      }
+    },
+    {
+      "slug": "scaledown/summarize",
+      "fecha": "2026-10-14",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.00029,
+        "2": 0.00029,
+        "3": 0.00029
+      }
+    },
+    {
+      "slug": "google/gemini-4-argon",
+      "fecha": "2026-10-14",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.022,
+        "2": 0.012,
+        "3": 0.018
+      }
+    },
+    {
+      "slug": "liquid/lfm-2.5-24b-a2b",
+      "fecha": "2026-10-14",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0055,
+        "2": 0.0028,
+        "3": 0.0026
+      }
+    },
+    {
+      "slug": "unbiased/pareto-26.9",
+      "fecha": "2026-10-14",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.02,
+        "2": 0.032,
+        "3": 0.016
       }
     }
   ],
