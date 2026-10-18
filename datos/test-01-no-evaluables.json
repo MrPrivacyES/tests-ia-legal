@@ -78,5 +78,21 @@
   "motivo": "Es un modelo de extracción: devuelve «Invalid request parameters» en dos intentos y no admite una petición de resumen.",
   "reintentar": false,
   "fecha": "2026-10-14"
+ },
+ {
+  "test": "t01",
+  "slug": "moondream/moondream3.1-9b-a2b",
+  "model": "Moondream: Moondream 3.1",
+  "motivo": "Modelo de visión: en dos intentos devuelve texto degenerado en bucle (encabezados y cifras repetidos hasta agotar 4.096 tokens), no un resumen",
+  "reintentar": false,
+  "fecha": "2026-10-18"
+ },
+ {
+  "test": "t01",
+  "slug": "moondream/moondream3-preview",
+  "model": "Moondream: Moondream 3 Preview",
+  "motivo": "Modelo de visión: en dos intentos devuelve texto degenerado en bucle (palabras repetidas hasta agotar 4.096 tokens), no un resumen",
+  "reintentar": false,
+  "fecha": "2026-10-18"
  }
 ]

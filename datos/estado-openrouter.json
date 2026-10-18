@@ -1,6 +1,6 @@
 {
   "corte": "2026-07-27",
-  "ultimo_barrido": "2026-10-14",
+  "ultimo_barrido": "2026-10-18",
   "tokens_entrada_estimados": 6500,
   "tokens_salida_estimados": 4000,
   "probados": [
@@ -932,6 +932,74 @@
         "1": 0.02,
         "2": 0.032,
         "3": 0.016
+      }
+    },
+    {
+      "slug": "unbiased/pareto-26.10",
+      "fecha": "2026-10-18",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0067,
+        "2": 0.0094,
+        "3": 0.0057
+      }
+    },
+    {
+      "slug": "nvidia/nemotron-3.5-super-vl",
+      "fecha": "2026-10-18",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0029,
+        "2": 0.0025,
+        "3": 0.0019
+      }
+    },
+    {
+      "slug": "meta/muse-spark-open",
+      "fecha": "2026-10-18",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.012,
+        "2": 0.0072,
+        "3": 0.013
+      }
+    },
+    {
+      "slug": "reflection/beam-1.0-501b-a23b",
+      "fecha": "2026-10-18",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0039,
+        "2": 0.0049,
+        "3": 0.0037
+      }
+    },
+    {
+      "slug": "xingchen-agi/xing4.0-29b-a4b:free",
+      "fecha": "2026-10-18",
+      "ejecuciones": 1,
+      "costes": {
+        "1": 0
+      }
+    },
+    {
+      "slug": "elorian/glimpse",
+      "fecha": "2026-10-18",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.031,
+        "2": 0.015,
+        "3": 0.0075
+      }
+    },
+    {
+      "slug": "deepseek/deepseek-v4.1-flash-1017",
+      "fecha": "2026-10-18",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0023,
+        "2": 0.0023,
+        "3": 0.0028
       }
     }
   ],
