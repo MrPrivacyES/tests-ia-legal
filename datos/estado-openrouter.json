@@ -1,6 +1,6 @@
 {
   "corte": "2026-07-27",
-  "ultimo_barrido": "2026-10-18",
+  "ultimo_barrido": "2026-10-19",
   "tokens_entrada_estimados": 6500,
   "tokens_salida_estimados": 4000,
   "probados": [
@@ -976,10 +976,12 @@
     },
     {
       "slug": "xingchen-agi/xing4.0-29b-a4b:free",
-      "fecha": "2026-10-18",
-      "ejecuciones": 1,
+      "fecha": "2026-10-19",
+      "ejecuciones": 3,
       "costes": {
-        "1": 0
+        "1": 0,
+        "2": 0,
+        "3": 0
       }
     },
     {
