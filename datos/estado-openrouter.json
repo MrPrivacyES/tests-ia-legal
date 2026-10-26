@@ -1,6 +1,6 @@
 {
   "corte": "2026-07-27",
-  "ultimo_barrido": "2026-10-19",
+  "ultimo_barrido": "2026-10-26",
   "tokens_entrada_estimados": 6500,
   "tokens_salida_estimados": 4000,
   "probados": [
@@ -1002,6 +1002,46 @@
         "1": 0.0023,
         "2": 0.0023,
         "3": 0.0028
+      }
+    },
+    {
+      "slug": "inception/mercury-3",
+      "fecha": "2026-10-26",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0028,
+        "2": 0.0039,
+        "3": 0.0038
+      }
+    },
+    {
+      "slug": "minimax/minimax-m3.1-flash",
+      "fecha": "2026-10-26",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0035,
+        "2": 0.0026,
+        "3": 0.0054
+      }
+    },
+    {
+      "slug": "recursive/flint-v1.0:free",
+      "fecha": "2026-10-26",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    },
+    {
+      "slug": "moonshotai/kimi-k3.1-pro",
+      "fecha": "2026-10-26",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.073,
+        "2": 0.065,
+        "3": 0.075
       }
     }
   ],
