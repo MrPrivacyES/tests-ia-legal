@@ -1,6 +1,6 @@
 {
   "corte": "2026-07-27",
-  "ultimo_barrido": "2026-10-26",
+  "ultimo_barrido": "2026-11-02",
   "tokens_entrada_estimados": 6500,
   "tokens_salida_estimados": 4000,
   "probados": [
@@ -1042,6 +1042,46 @@
         "1": 0.073,
         "2": 0.065,
         "3": 0.075
+      }
+    },
+    {
+      "slug": "openai/gpt-6.1-terra",
+      "fecha": "2026-11-02",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0089,
+        "2": 0.0091,
+        "3": 0.009
+      }
+    },
+    {
+      "slug": "openai/gpt-6.1-terra-pro",
+      "fecha": "2026-11-02",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.02,
+        "2": 0.019,
+        "3": 0.026
+      }
+    },
+    {
+      "slug": "particle-ai/particle-1",
+      "fecha": "2026-11-02",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0015,
+        "2": 0.0016,
+        "3": 0.0024
+      }
+    },
+    {
+      "slug": "z-ai/glm-5.3-flashx-legal",
+      "fecha": "2026-11-02",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0032,
+        "2": 0.0014,
+        "3": 0.0015
       }
     }
   ],
