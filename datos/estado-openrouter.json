@@ -1,6 +1,6 @@
 {
   "corte": "2026-07-27",
-  "ultimo_barrido": "2026-11-02",
+  "ultimo_barrido": "2026-11-16",
   "tokens_entrada_estimados": 6500,
   "tokens_salida_estimados": 4000,
   "probados": [
@@ -1082,6 +1082,156 @@
         "1": 0.0032,
         "2": 0.0014,
         "3": 0.0015
+      }
+    },
+    {
+      "slug": "motif-technologies/motif-3",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0026,
+        "2": 0.0017,
+        "3": 0.0019
+      }
+    },
+    {
+      "slug": "tencent/hy4",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.012,
+        "2": 0.01,
+        "3": 0.011
+      }
+    },
+    {
+      "slug": "ricursiveai/ripple-65b-preview",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0021,
+        "2": 0.012,
+        "3": 0.0014
+      }
+    },
+    {
+      "slug": "kt/midm-k-3.0-pro",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0024,
+        "2": 0.0022,
+        "3": 0.0016
+      }
+    },
+    {
+      "slug": "liquid/lfm-3-1.7b",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0011,
+        "2": 0.00082,
+        "3": 0.00087
+      }
+    },
+    {
+      "slug": "meta/muse-ember",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0022,
+        "2": 0.0026,
+        "3": 0.0024
+      }
+    },
+    {
+      "slug": "anthropic/claude-fable-5.2",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.16,
+        "2": 0.15,
+        "3": 0.17
+      }
+    },
+    {
+      "slug": "thinkingmachines/inkling-2-small",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0054,
+        "2": 0.0062,
+        "3": 0.0061
+      }
+    },
+    {
+      "slug": "nex-agi/nex-n2.6",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0012,
+        "2": 0.00082,
+        "3": 0.00069
+      }
+    },
+    {
+      "slug": "google/gemini-4-carbon",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.023,
+        "2": 0.04,
+        "3": 0.039
+      }
+    },
+    {
+      "slug": "baidu/ernie-light-dt-1.0-intl",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.036,
+        "2": 0.025,
+        "3": 0.1
+      }
+    },
+    {
+      "slug": "baidu/ernie-5.5-flash-preview:free",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    },
+    {
+      "slug": "google/gemini-4-hydrogen",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.026,
+        "2": 0.024,
+        "3": 0.023
+      }
+    },
+    {
+      "slug": "qwen/qwen4-max",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.042,
+        "2": 0.022,
+        "3": 0.021
+      }
+    },
+    {
+      "slug": "inclusionai/ling-3.2-flash:free",
+      "fecha": "2026-11-16",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0,
+        "2": 0,
+        "3": 0
       }
     }
   ],
