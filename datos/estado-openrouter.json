@@ -1,6 +1,6 @@
 {
   "corte": "2026-07-27",
-  "ultimo_barrido": "2026-11-16",
+  "ultimo_barrido": "2026-11-23",
   "tokens_entrada_estimados": 6500,
   "tokens_salida_estimados": 4000,
   "probados": [
@@ -1232,6 +1232,96 @@
         "1": 0,
         "2": 0,
         "3": 0
+      }
+    },
+    {
+      "slug": "tencent/hy4-flash",
+      "fecha": "2026-11-23",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0012,
+        "2": 0.0008,
+        "3": 0.00071
+      }
+    },
+    {
+      "slug": "openai/gpt-6.2-sol",
+      "fecha": "2026-11-23",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.018,
+        "2": 0.017,
+        "3": 0.018
+      }
+    },
+    {
+      "slug": "openai/gpt-6.2-sol-pro",
+      "fecha": "2026-11-23",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.037,
+        "2": 0.038,
+        "3": 0.037
+      }
+    },
+    {
+      "slug": "openai/gpt-6.2-astra",
+      "fecha": "2026-11-23",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.069,
+        "2": 0.067,
+        "3": 0.068
+      }
+    },
+    {
+      "slug": "openai/gpt-6.2-astra-pro",
+      "fecha": "2026-11-23",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.16,
+        "2": 0.15,
+        "3": 0.16
+      }
+    },
+    {
+      "slug": "google/gemini-4-neon",
+      "fecha": "2026-11-23",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.051,
+        "2": 0.042,
+        "3": 0.043
+      }
+    },
+    {
+      "slug": "mistralai/pixtral-large-2502",
+      "fecha": "2026-11-23",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.02,
+        "2": 0.02,
+        "3": 0.02
+      }
+    },
+    {
+      "slug": "thinkingmachines/inkling-2-mini",
+      "fecha": "2026-11-23",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0014,
+        "2": 0.0012,
+        "3": 0.00084
+      }
+    },
+    {
+      "slug": "radixark/daisyrose-27b",
+      "fecha": "2026-11-23",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.014,
+        "2": 0.026,
+        "3": 0.024
       }
     }
   ],
