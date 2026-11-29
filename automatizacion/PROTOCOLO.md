@@ -2,7 +2,7 @@
 
 Este documento es el procedimiento completo para pasar el test a los modelos nuevos de OpenRouter, clasificar las respuestas y publicar la tabla. Lo ejecuta una tarea programada cada lunes a las 10:00, pero está escrito para que cualquier sesión de Claude (o una persona) pueda seguirlo sin contexto previo.
 
-Carpeta de trabajo: `/Users/jorgemorellramos/Desktop/Claude CoWork/Tests IA Legal` (es el repositorio git `MrPrivacyES/tests-ia-legal`).
+Carpeta de trabajo: `/Users/jorgemorellramos/Desktop/Claude CoWork/CODE/Tests IA Legal` (es el repositorio git `MrPrivacyES/tests-ia-legal`).
 
 ---
 
@@ -18,7 +18,7 @@ Carpeta de trabajo: `/Users/jorgemorellramos/Desktop/Claude CoWork/Tests IA Lega
 ## 1. Preparación
 
 ```bash
-cd "/Users/jorgemorellramos/Desktop/Claude CoWork/Tests IA Legal"
+cd "/Users/jorgemorellramos/Desktop/Claude CoWork/CODE/Tests IA Legal"
 git status --short          # debe estar limpio; si no, informar y parar
 git pull --ff-only
 node --version
@@ -217,7 +217,7 @@ gh repo edit MrPrivacyES/tests-ia-legal --description "Tests de The Legal Letter
 
 GitHub Pages se reconstruye solo (dominio propio tests.thelegaletters.com; el archivo CNAME del repositorio debe conservarse). Comprobar: `curl -sL https://tests.thelegaletters.com/ | grep -c "<nombre de un modelo nuevo>"` debe dar al menos 1 (puede tardar un minuto).
 
-Republicar el artefacto en la misma URL: herramienta `Artifact` con `file_path` = `/Users/jorgemorellramos/Desktop/Claude CoWork/Tests IA Legal/index.html` y `url` = `https://claude.ai/code/artifact/d0797526-5f0a-45b9-b0a9-acddb98803e0`. Si la herramienta no está disponible, se menciona en el informe. No hay que pasar `capabilities`: la declaración `downloads` (necesaria para que el botón «Descargar CSV» funcione en el visor) se conserva de una publicación a la siguiente.
+Republicar el artefacto en la misma URL: herramienta `Artifact` con `file_path` = `/Users/jorgemorellramos/Desktop/Claude CoWork/CODE/Tests IA Legal/index.html` y `url` = `https://claude.ai/code/artifact/d0797526-5f0a-45b9-b0a9-acddb98803e0`. Si la herramienta no está disponible, se menciona en el informe. No hay que pasar `capabilities`: la declaración `downloads` (necesaria para que el botón «Descargar CSV» funcione en el visor) se conserva de una publicación a la siguiente.
 
 Cerrar la pestaña propia del navegador.
 
