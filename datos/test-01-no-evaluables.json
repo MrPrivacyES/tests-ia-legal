@@ -94,5 +94,21 @@
   "motivo": "Modelo de visión: en dos intentos devuelve texto degenerado en bucle (palabras repetidas hasta agotar 4.096 tokens), no un resumen",
   "reintentar": false,
   "fecha": "2026-10-18"
+ },
+ {
+  "test": "t01",
+  "slug": "stealth/tinsel-alpha",
+  "model": "Tinsel Alpha",
+  "motivo": "El proveedor indica que el modelo no está disponible en la región de la cuenta.",
+  "reintentar": false,
+  "fecha": "2026-12-07"
+ },
+ {
+  "test": "t01",
+  "slug": "scaledown/toolcall:free",
+  "model": "ScaleDown: Toolcall (free)",
+  "motivo": "Es un modelo de llamadas a herramientas: devuelve «Invalid request parameters» en dos intentos y no admite una petición de resumen.",
+  "reintentar": false,
+  "fecha": "2026-12-07"
  }
 ]

@@ -1,6 +1,6 @@
 {
   "corte": "2026-07-27",
-  "ultimo_barrido": "2026-11-29",
+  "ultimo_barrido": "2026-12-07",
   "tokens_entrada_estimados": 6500,
   "tokens_salida_estimados": 4000,
   "probados": [
@@ -1362,6 +1362,66 @@
         "1": 0.00073,
         "2": 0.00074,
         "3": 0.00038
+      }
+    },
+    {
+      "slug": "stepfun/step-5",
+      "fecha": "2026-12-07",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.037,
+        "2": 0.046,
+        "3": 0.014
+      }
+    },
+    {
+      "slug": "amazon/ergo-1.0",
+      "fecha": "2026-12-07",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.03,
+        "2": 0.024,
+        "3": 0.019
+      }
+    },
+    {
+      "slug": "z-ai/glm-5.4",
+      "fecha": "2026-12-07",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.021,
+        "2": 0.012,
+        "3": 0.017
+      }
+    },
+    {
+      "slug": "minimax/minimax-m4",
+      "fecha": "2026-12-07",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.038,
+        "2": 0.019,
+        "3": 0.033
+      }
+    },
+    {
+      "slug": "qwen/qwen4-35b-a3b",
+      "fecha": "2026-12-07",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0.0019,
+        "2": 0.0031,
+        "3": 0.0061
+      }
+    },
+    {
+      "slug": "recursive/flint-v1.1:free",
+      "fecha": "2026-12-07",
+      "ejecuciones": 3,
+      "costes": {
+        "1": 0,
+        "2": 0,
+        "3": 0
       }
     }
   ],
