@@ -110,5 +110,13 @@
   "motivo": "Es un modelo de llamadas a herramientas: devuelve «Invalid request parameters» en dos intentos y no admite una petición de resumen.",
   "reintentar": false,
   "fecha": "2026-12-07"
+ },
+ {
+  "test": "t01",
+  "slug": "scaledown/toolcall-fast:free",
+  "model": "ScaleDown: Toolcall Fast (free)",
+  "motivo": "Devuelve «Invalid request parameters» en dos intentos: es un modelo de enrutado de llamadas a herramientas que no acepta una petición de chat",
+  "reintentar": false,
+  "fecha": "2026-12-18"
  }
 ]
